@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240" role="img" aria-label="Logo: a climber on a snowy mountain">
+  <defs>
+    <clipPath id="c"><circle cx="60" cy="60" r="60"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <!-- sky and sun -->
+    <rect width="120" height="120" fill="#1fb6dc"/>
+    <circle cx="32" cy="30" r="15" fill="#6fd3ec"/>
+    <circle cx="32" cy="30" r="10" fill="#ffffff"/>
+    <!-- far ice peak -->
+    <path d="M-4,120 L18,78 L34,92 L46,120 Z" fill="#7fd6ee"/>
+    <path d="M18,78 L26,86 L22,120 L10,120 Z" fill="#5cc6e4"/>
+    <!-- main rock face -->
+    <path d="M30,120 L72,36 L96,14 L130,0 L130,120 Z" fill="#cfd8de"/>
+    <path d="M96,14 L130,0 L130,120 L104,120 L108,60 Z" fill="#a9b8c3"/>
+    <!-- snow caps -->
+    <path d="M72,36 L96,14 L130,0 L130,10 L104,24 L98,34 L92,30 L84,42 L78,38 Z" fill="#ffffff"/>
+    <path d="M48,84 L58,64 L66,70 L74,62 L80,68 L64,78 L56,76 Z" fill="#ffffff"/>
+    <path d="M30,120 L40,100 L48,106 L58,98 L66,104 L52,120 Z" fill="#ffffff"/>
+    <!-- rope -->
+    <path d="M108,4 C98,30 86,48 70,62" stroke="#7d8f9c" stroke-width="1.2" fill="none"/>
+    <!-- climber -->
+    <g transform="translate(58 64)">
+      <!-- legs -->
+      <path d="M-2,14 L-6,26 L-1,27 L3,16 Z" fill="#1b1b1d"/>
+      <path d="M2,14 L10,24 L13,21 L6,12 Z" fill="#1b1b1d"/>
+      <path d="M-7,26 L-1,28 L-1,30 L-8,29 Z" fill="#d9322b"/>
+      <path d="M10,24 L14,20 L16,22 L12,27 Z" fill="#d9322b"/>
+      <!-- body -->
+      <path d="M-4,2 L8,0 L9,15 L-3,16 Z" fill="#d9322b"/>
+      <!-- arm reaching to rope -->
+      <path d="M6,3 L13,-3 L15,-1 L9,6 Z" fill="#d9322b"/>
+      <circle cx="14" cy="-2" r="1.8" fill="#2a2a2a"/>
+      <!-- backpack -->
+      <rect x="-11" y="0" width="9" height="14" rx="4" fill="#1b1b1d" stroke="#3a3a3e" stroke-width="1"/>
+      <!-- helmet / head -->
+      <circle cx="2" cy="-4" r="5" fill="#d9322b"/>
+      <rect x="-3" y="-3.5" width="10" height="1.6" fill="#2a2a2a"/>
+    </g>
+  </g>
+</svg>
